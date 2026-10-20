@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [1.1.0] - 2026-10-19
 
+- This commit makes `.github/workflows/rig-lattice.yml` manual-only (`workflow_dispatch`), because its scorer is not installable and the always-skipped run on every push was being read as the latest CI result.
+
 Polish wave (2026-10-19, same day, this commit): `timeout-minutes: 15` was added to
 every job in `.github/workflows/ci.yml`, `rig-lattice.yml`, `smoke.yml` and
 `weekly.yml`, and `tests/test_repo_hygiene.py` was added. That test asserts from
